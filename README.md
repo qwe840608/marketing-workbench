@@ -188,3 +188,5 @@ MIT License, see [`LICENSE`](LICENSE). Using this project still requires followi
 ## Acknowledgements
 
 This project is built on many open-source projects, with special thanks to [FastAPI](https://fastapi.tiangolo.com/), [SQLAlchemy](https://www.sqlalchemy.org/), [Alembic](https://alembic.sqlalchemy.org/), [React](https://react.dev/), [Vite](https://vite.dev/), [uv](https://docs.astral.sh/uv/), [Playwright](https://playwright.dev/) and the [Model Context Protocol](https://modelcontextprotocol.io/).
+
+Author: Ruide RED (ruidefilm) — https://ruidefilm.com/
