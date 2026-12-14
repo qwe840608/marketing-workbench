@@ -16,7 +16,6 @@ from app.models import (
     StaffBrand,
     Thread,
 )
-from app.models.base import utc_now
 from app.services import dashboard
 
 
@@ -316,7 +315,8 @@ def add_thread(session, account, name, when, *, kind="comment_thread", status="p
 
 @pytest.fixture
 def workspace(client, classified_data):
-    now = utc_now()
+    # 固定共用留言時間，避免執行日落入儀表板測試的本期或前期。
+    now = datetime(2026, 10, 15, 12, tzinfo=UTC)
     with client.app.state.session_factory.begin() as session:
         other = Brand(slug="workspace-other", name="[測試] 另一品牌")
         session.add(other)
