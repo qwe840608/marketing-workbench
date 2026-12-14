@@ -188,3 +188,5 @@ MIT License，见 [`LICENSE`](LICENSE)。使用本项目仍须遵守各平台条
 ## 致谢
 
 本项目建立在许多开源项目之上，特别感谢 [FastAPI](https://fastapi.tiangolo.com/)、[SQLAlchemy](https://www.sqlalchemy.org/)、[Alembic](https://alembic.sqlalchemy.org/)、[React](https://react.dev/)、[Vite](https://vite.dev/)、[uv](https://docs.astral.sh/uv/)、[Playwright](https://playwright.dev/) 与 [Model Context Protocol](https://modelcontextprotocol.io/)。
+
+OpenAI Codex（AI 协作工具）协助实现了 Agent 共用的 MCP 端点并测试了连接流程。在 [PR #1](https://github.com/qwe840608/marketing-workbench/pull/1) 中，Codex 还协助修复了仪表盘测试依赖执行日期的问题，并在 Windows 上运行了后端回归测试。

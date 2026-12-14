@@ -188,3 +188,5 @@ MIT License です。[`LICENSE`](LICENSE) をご覧ください。本プロジ�
 ## 謝辞
 
 本プロジェクトは多くのオープンソースプロジェクトの上に成り立っています。特に [FastAPI](https://fastapi.tiangolo.com/)、[SQLAlchemy](https://www.sqlalchemy.org/)、[Alembic](https://alembic.sqlalchemy.org/)、[React](https://react.dev/)、[Vite](https://vite.dev/)、[uv](https://docs.astral.sh/uv/)、[Playwright](https://playwright.dev/)、[Model Context Protocol](https://modelcontextprotocol.io/) に感謝します。
+
+OpenAI Codex（AI 協働ツール）は、エージェント共通の MCP エンドポイントの実装と接続フローのテストを支援しました。[PR #1](https://github.com/qwe840608/marketing-workbench/pull/1) では、ダッシュボードのテスト結果が実行日に左右される問題の修正と、Windows でのバックエンドの回帰テストを支援しました。
