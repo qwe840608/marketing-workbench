@@ -189,4 +189,6 @@ MIT License, see [`LICENSE`](LICENSE). Using this project still requires followi
 
 This project is built on many open-source projects, with special thanks to [FastAPI](https://fastapi.tiangolo.com/), [SQLAlchemy](https://www.sqlalchemy.org/), [Alembic](https://alembic.sqlalchemy.org/), [React](https://react.dev/), [Vite](https://vite.dev/), [uv](https://docs.astral.sh/uv/), [Playwright](https://playwright.dev/) and the [Model Context Protocol](https://modelcontextprotocol.io/).
 
+OpenAI Codex (an AI collaboration tool) helped implement the shared MCP endpoint for agents and test the connection flow. In [PR #1](https://github.com/qwe840608/marketing-workbench/pull/1), Codex also helped make dashboard tests independent of the run date and verify the fix with backend regression tests on Windows.
+
 Author: Ruide RED (ruidefilm) — https://ruidefilm.com/
